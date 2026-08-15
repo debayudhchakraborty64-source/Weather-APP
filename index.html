@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather APP</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name"
+            >
+
+            <button onclick="searchWeather()">
+                Search
+            </button>
+        </div>
+
+        <div class="weather-card">
+
+            <div class="weather-icon" id="weatherIcon">
+                ☀️
+            </div>
+
+            <h1 id="cityName">Kolkata</h1>
+
+            <h2>
+                <span id="temperature">30</span>°C
+            </h2>
+
+            <p id="description">Sunny</p>
+
+            <div class="details">
+
+                <div class="detail">
+                    <span>💧</span>
+                    <p>Humidity</p>
+                    <h3 id="humidity">65%</h3>
+                </div>
+
+                <div class="detail">
+                    <span>💨</span>
+                    <p>Wind Speed</p>
+                    <h3 id="wind">12 km/h</h3>
+                </div>
+
+                <div class="detail">
+                    <span>🌡️</span>
+                    <p>Feels Like</p>
+                    <h3 id="feelsLike">32°C</h3>
+                </div>
+
+                <div class="detail">
+                    <span>☁️</span>
+                    <p>Clouds</p>
+                    <h3 id="clouds">20%</h3>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
